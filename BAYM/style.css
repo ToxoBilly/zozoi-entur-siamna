@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+}
+body{
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: bisque;
+    flex-wrap: wrap;
+}
+h2{
+    position: absolute;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: -200px;
+    color: rgb(255, 255, 255);
+    text-shadow: 
+    -1px -1px 0 black,  
+     1px -1px 0 black,  
+    -1px  1px 0 black,  
+     1px  1px 0 black;
+}
+.container{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 450px;
+    height: 300px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+}
+button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    width: 150px;
+    height: 40px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    color: aliceblue;
+    padding: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1 rem;
+}
+.icon-container{
+    overflow: hidden;
+    width: 95px;
+    height: 95px;
+    position: relative;
+    border-radius: 7px;
+    padding: 5px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+img{
+    position: absolute;
+    width: 500px;
+    filter: blur(1px);
+}
+.icon{
+    margin-left: -15px;
+    margin-top: -10px;
+    width: 120px;
+    filter: blur(0);
+}
+btn2{
+    border: 1px solid rgba(255, 0, 0, 0.514);
+}
